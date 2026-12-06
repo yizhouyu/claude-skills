@@ -1,6 +1,6 @@
 # Claude Skills
 
-Eleven skills I use daily with Claude Code, covering three workflows I got tired of doing by hand: a cross-agent memory system, YouTube publishing, and health-data analysis. Each is a folder with a `SKILL.md` that Claude loads when the task comes up.
+Twelve skills I use daily with Claude Code, covering three workflows I got tired of doing by hand: a cross-agent memory system, YouTube publishing, and health-data analysis. Each is a folder with a `SKILL.md` that Claude loads when the task comes up.
 
 | Skill | What it does |
 |---|---|
@@ -12,6 +12,7 @@ Eleven skills I use daily with Claude Code, covering three workflows I got tired
 | [`organize-trip-videos`](organize-trip-videos/SKILL.md) | Sorts a trip's footage by date into numbered CapCut project folders |
 | [`credit-karma`](credit-karma/SKILL.md) | Bulk-fixes mis-categorized Credit Karma transactions through CK's own web API (in a logged-in browser), then answers spending questions; personal rules live in the memory folder, not here |
 | [`health`](health/SKILL.md) | Analyzes Oura data — weekly sentinel reports, weekday-strain and bedtime deep dives, anomaly interpretation |
+| [`concert-edit`](concert-edit/SKILL.md) | Cuts a multi-camera live concert into vertical shorts, full-song videos and musician reels: camera sync, forced-alignment lyric captions, stem remixing, "ears" checks for audio I can't hear, and the organiser review loop |
 | [`deep-research-survey`](deep-research-survey/SKILL.md) | Multi-agent parallel investigation with cross-source verification, for topic surveys |
 | [`skill-writing-guide`](skill-writing-guide/SKILL.md) | Best practices for writing skill files — loaded whenever I write another one |
 
